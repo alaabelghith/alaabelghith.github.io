@@ -370,6 +370,7 @@ h1,h2,h3,h4{font-weight:600;letter-spacing:-.02em;line-height:1.05}
           <li><a href="/work/personal-and-spec/">Personal &amp; spec — films and FX</a></li>
           <li><a href="/work/fooh-black-friday/">Kids Store — Black Friday FOOH (spec ad)</a></li>
           <li><a href="/work/body-swap-dance/">One dancer, three characters (AI body swap)</a></li>
+          <li><a href="/work/tunisian-parliament-short/">Tunisian Parliament — Arabic editorial short</a></li>
         </ul>
       </div>
 <section class="pf-group" aria-labelledby="fashion-title">
@@ -605,7 +606,7 @@ const CATS=[
  {k:'urban',n:'Urban'},
  {k:'industrial',n:'Industrial'}
 ];
-const INTENTS=[{k:'branding',n:'Branding'},{k:'ad',n:'Ad'},{k:'entertainment',n:'Entertainment'}];
+const INTENTS=[{k:'branding',n:'Branding'},{k:'ad',n:'Ad'},{k:'entertainment',n:'Entertainment'},{k:'editorial',n:'Editorial'}];
 const TECH=[{k:'cgi',n:'CGI / 3D'},{k:'hybrid',n:'Hybrid'},{k:'ai',n:'AI'}];
 /* 3D & VFX disciplines, for studios and recruiters. Tag a piece with disc:['pyro',...] to file it here. */
 const DISC_GROUPS=[{k:'sim',n:'Simulation FX',tab:'FX'},{k:'char',n:'Character FX & rigging',tab:'CFX'},{k:'look',n:'Look & world',tab:'Look'},{k:'tools',n:'Tools & pipeline',tab:'Tools'}];
@@ -779,6 +780,7 @@ const PIECES=[
  {kind:'yt',id:'PYQK6BPQ9Sk',o:'v',t:'Kids Store FOOH — electro swing cut',s:'Alternate music edit · 9:16',co:'personal',cats:['dooh:ad','social:ad'],tech:'ai',cover:'media/fooh_black_friday_poster.jpg',page:'fooh-black-friday'},
  {kind:'yt',id:'7Y9NeUXplok',o:'v',t:'Sapphire kaftan — fashion film',s:'30 s · 9:16',co:'personal',cats:['social:ad','product:ad'],tech:'ai',cover:'media/sapphire_kaftan/sapphire-kaftan-poster.webp',page:'sapphire-kaftan-film'},
  {kind:'yt',id:'BieE9E_1WbU',o:'h',t:'One dancer, three characters — body-swap montage',s:'19 s · montage then 2×2 grid · 16:9',co:'personal',cats:['social:entertainment'],tech:'ai',cover:'media/body-swap-dance/poster.jpg',page:'body-swap-dance'},
+ {kind:'yt',id:'GO9PDfkGZIY',o:'v',t:'Tunisian Parliament — Arabic editorial short',s:'Independent editing sample · 60 s · 9:16',co:'personal',cats:['social:editorial'],tech:'ai',cover:'https://i.ytimg.com/vi/GO9PDfkGZIY/hqdefault.jpg',page:'tunisian-parliament-short'},
  {kind:'yt',id:'gyW_0ZEds_E',o:'h',t:'AI product films — spec reel',s:'75 s · beverage, fashion, telecom, beauty, chocolate · fictional brands',co:'personal',cats:['tv:ad','social:ad','product:ad'],tech:'ai'},
  {kind:'yt',id:'w63HVqN_Xr0',o:'h',t:'Demoreel 2023/2024',s:'Houdini FX',co:'personal',cats:['tv:entertainment'],tech:'cgi',reel:true},
  {kind:'yt',id:'E0DWLU96HbU',o:'h',t:'Demoreel 2022/2023',s:'Barcelona year 2 — Houdini FX',co:'personal',cats:['tv:entertainment'],tech:'cgi',reel:true},
@@ -850,7 +852,7 @@ function heroHtml(h){
   return '';
 }
 /* company folders that also exist as crawlable pages under /work/<slug>/ */
-const WORK_PAGES={'16n':'16-neuvieme','cc':'candles-and-chocolate','mt':'maison-turki','lp':'la-palmera','acr':'acr-advertising','fm':'fashion-mirror','hg':'human-generator','wb':'wheel-builder','ft':'football-tunisia','lai':'live-ai','sv':'seat-view','lab':'world-window','personal':'personal-and-spec','fooh-black-friday':'fooh-black-friday','sapphire-kaftan-film':'sapphire-kaftan-film','body-swap-dance':'body-swap-dance'};
+const WORK_PAGES={'16n':'16-neuvieme','cc':'candles-and-chocolate','mt':'maison-turki','lp':'la-palmera','acr':'acr-advertising','fm':'fashion-mirror','hg':'human-generator','wb':'wheel-builder','ft':'football-tunisia','lai':'live-ai','sv':'seat-view','lab':'world-window','personal':'personal-and-spec','fooh-black-friday':'fooh-black-friday','sapphire-kaftan-film':'sapphire-kaftan-film','body-swap-dance':'body-swap-dance','tunisian-parliament-short':'tunisian-parliament-short'};
 function folderCard(route,name,meta,cover,tab,opts){
   opts=opts||{};const logo=opts.logo?'<span class="folder__logo"><img src="'+opts.logo+'" alt=""></span>':'';
   let inner=cover?'<img src="'+cover+'" alt="" loading="lazy">':opts.label?'<div class="folder__lock">'+opts.label+'</div>':(opts.lock?'<div class="folder__lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Private reel on request</div>':'<div class="folder__empty">Coming soon</div>');
